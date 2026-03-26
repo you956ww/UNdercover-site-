@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where node:*)",
+      "Bash(where npm:*)",
+      "Bash(echo PATH=$PATH)",
+      "Read(//c/Program Files/nodejs/**)",
+      "Read(//c/Users/youid/AppData/Roaming/**)",
+      "Read(//c//**)",
+      "Bash(cmd.exe /c \"where npm\")",
+      "Bash(cmd.exe /c \"where node\")",
+      "Bash(export PATH=\"$PATH:/c/Program Files/nodejs\")",
+      "Bash(npm --version)",
+      "Bash(\"/c/Program Files/nodejs/node.exe\" --version)",
+      "Bash(\"/c/Program Files/nodejs/npm\" --version)",
+      "Read(//c/Users/youid/AppData/Local/**)",
+      "Read(//c/Program Files/**)",
+      "Bash(cmd.exe //c \"where node\")",
+      "Bash(cmd.exe //c \"where npm\")",
+      "Bash(\"/c/Program Files \\(x86\\)/Brackets/node.exe\" --version)",
+      "Bash(cmd.exe //c \"npm --version\")",
+      "Bash(powershell.exe -Command \"Get-Command npm -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Source\")",
+      "Bash(powershell.exe -Command \"Get-Command node -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Source\")",
+      "Read(//c/Users/youid/**)",
+      "Read(//c/Users/youid/scoop/apps/**)",
+      "Read(//c/ProgramData/chocolatey/bin/**)",
+      "Bash(export PATH=\"/c/Program Files/nodejs:$PATH\")",
+      "Bash(npm install:*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(cmd.exe //c \"netstat -ano | findstr :3001\")",
+      "Bash(cmd.exe //c \"taskkill /PID 14000 /F\")",
+      "Bash(\"/c/Program Files/nodejs/npm.cmd\" --version)",
+      "Bash(cmd.exe //c \"netstat -ano | findstr :3001 | findstr LISTENING\")",
+      "Bash(cmd.exe //c \"taskkill /PID 10852 /F\")",
+      "Bash(cmd.exe //c \"taskkill /PID 13860 /F\")",
+      "Bash(cmd.exe //c \"for /f \"\"tokens=5\"\" %a in \\(''netstat -ano ^| findstr :3001 ^| findstr LISTENING''\\) do taskkill /PID %a /F\")"
+    ]
+  }
+}
